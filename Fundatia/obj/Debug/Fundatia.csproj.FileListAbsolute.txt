@@ -1,0 +1,11 @@
+D:\ORADEA\SEM1\Grafica\Fundatia\Fundatia\bin\Debug\Fundatia.exe.config
+D:\ORADEA\SEM1\Grafica\Fundatia\Fundatia\bin\Debug\Fundatia.exe
+D:\ORADEA\SEM1\Grafica\Fundatia\Fundatia\bin\Debug\Fundatia.pdb
+D:\ORADEA\SEM1\Grafica\Fundatia\Fundatia\obj\Debug\Fundatia.csproj.AssemblyReference.cache
+D:\ORADEA\SEM1\Grafica\Fundatia\Fundatia\obj\Debug\Fundatia.Properties.Resources.resources
+D:\ORADEA\SEM1\Grafica\Fundatia\Fundatia\obj\Debug\Fundatia.csproj.GenerateResource.cache
+D:\ORADEA\SEM1\Grafica\Fundatia\Fundatia\obj\Debug\Fundatia.csproj.CoreCompileInputs.cache
+D:\ORADEA\SEM1\Grafica\Fundatia\Fundatia\obj\Debug\Fundatia.exe
+D:\ORADEA\SEM1\Grafica\Fundatia\Fundatia\obj\Debug\Fundatia.pdb
+D:\ORADEA\SEM1\Grafica\Fundatia\Fundatia\obj\Debug\Fundatia.exe.config
+D:\ORADEA\SEM1\Grafica\Fundatia\Fundatia\obj\Debug\Fundatia.Fundatia.resources

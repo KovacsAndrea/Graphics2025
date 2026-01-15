@@ -1,0 +1,465 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\mountains\\mountain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\mountains\\mountain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\fundatia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\fundatia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\fundatia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\fundatia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\house\\graffiti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\house\\graffiti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\house\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\house\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\house\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\house\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\vegetation\\forrest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\vegetation\\forrest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\vegetation\\tree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\vegetation\\tree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\vegetation\\flower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\vegetation\\flower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\fundatia\\illustrations\\fence\\fence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\fence\\fence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\vegetation\\feriga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\vegetation\\feriga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\vegetation\\bushes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\vegetation\\bushes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\birds\\flockofbirds.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\birds\\flockofbirds.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\birds\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\birds\\bird.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\models\\bezier\\segment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\models\\bezier\\segment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\models\\bezier\\beziergrad1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\models\\bezier\\beziergrad1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\fundatia\\illustrations\\sky\\sky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\sky\\sky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\clouds\\cloud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\clouds\\cloud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\sun\\sun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\sun\\sun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\fundatia\\models\\poligon\\poligon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\models\\poligon\\poligon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\fundatia\\assets\\coord.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\assets\\coord.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\fundatia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\house\\window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\house\\window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|d:\\oradea\\sem1\\grafica\\fundatia\\fundatia\\illustrations\\house\\roof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\house\\roof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\fundatia\\illustrations\\ground\\ground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\illustrations\\ground\\ground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\fundatia\\assets\\style.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F0522A-0DFA-48DA-A8E1-FF424440BB18}|Fundatia\\Fundatia.csproj|solutionrelative:fundatia\\assets\\style.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 106,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Fundatia.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Fundatia.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Fundatia.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Fundatia.cs",
+              "RelativeToolTip": "Fundatia\\Fundatia.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowFcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T21:01:25.684Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Fundatia.cs [Design]",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Fundatia.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Fundatia.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Fundatia.cs [Design]",
+              "RelativeToolTip": "Fundatia\\Fundatia.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T23:54:28.708Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Mountain.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Mountains\\Mountain.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Mountains\\Mountain.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Mountains\\Mountain.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Mountains\\Mountain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T23:02:21.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Flower.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Vegetation\\Flower.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Vegetation\\Flower.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Vegetation\\Flower.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Vegetation\\Flower.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T22:38:34.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Forrest.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Vegetation\\Forrest.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Vegetation\\Forrest.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Vegetation\\Forrest.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Vegetation\\Forrest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T22:29:03.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Tree.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Vegetation\\Tree.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Vegetation\\Tree.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Vegetation\\Tree.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Vegetation\\Tree.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T22:28:22.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Bushes.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Vegetation\\Bushes.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Vegetation\\Bushes.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Vegetation\\Bushes.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Vegetation\\Bushes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T22:18:35.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Feriga.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Vegetation\\Feriga.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Vegetation\\Feriga.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Vegetation\\Feriga.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Vegetation\\Feriga.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T21:42:28.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FlockOfBirds.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Birds\\FlockOfBirds.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Birds\\FlockOfBirds.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Birds\\FlockOfBirds.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Birds\\FlockOfBirds.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T21:34:11.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Bird.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Birds\\Bird.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Birds\\Bird.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Birds\\Bird.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Birds\\Bird.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T21:19:44.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Segment.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Models\\Bezier\\Segment.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Models\\Bezier\\Segment.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Models\\Bezier\\Segment.cs",
+              "RelativeToolTip": "Fundatia\\Models\\Bezier\\Segment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T20:46:08.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BezierGrad1.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Models\\Bezier\\BezierGrad1.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Models\\Bezier\\BezierGrad1.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Models\\Bezier\\BezierGrad1.cs",
+              "RelativeToolTip": "Fundatia\\Models\\Bezier\\BezierGrad1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvywAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T20:45:50.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Cloud.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Clouds\\Cloud.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Clouds\\Cloud.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Clouds\\Cloud.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Clouds\\Cloud.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T20:14:57.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Sun.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Sun\\Sun.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Sun\\Sun.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Sun\\Sun.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Sun\\Sun.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T19:10:33.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Graffiti.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\House\\Graffiti.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\House\\Graffiti.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\House\\Graffiti.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\House\\Graffiti.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwDYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T18:41:53.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Door.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\House\\Door.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\House\\Door.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\House\\Door.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\House\\Door.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T18:26:38.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Window.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\House\\Window.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\House\\Window.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\House\\Window.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\House\\Window.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T17:51:03.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Roof.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\House\\Roof.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\House\\Roof.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\House\\Roof.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\House\\Roof.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T17:29:23.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "House.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\House\\House.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\House\\House.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\House\\House.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\House\\House.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T16:32:11.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Sky.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Sky\\Sky.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Sky\\Sky.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Sky\\Sky.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Sky\\Sky.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T11:40:53.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Ground.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Ground\\Ground.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Ground\\Ground.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Ground\\Ground.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Ground\\Ground.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T11:40:31.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Coord.txt",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Assets\\Coord.txt",
+              "RelativeDocumentMoniker": "Fundatia\\Assets\\Coord.txt",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Assets\\Coord.txt",
+              "RelativeToolTip": "Fundatia\\Assets\\Coord.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-12T21:05:32.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Program.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Program.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Program.cs",
+              "RelativeToolTip": "Fundatia\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:49:13.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Poligon.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Models\\Poligon\\Poligon.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Models\\Poligon\\Poligon.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Models\\Poligon\\Poligon.cs",
+              "RelativeToolTip": "Fundatia\\Models\\Poligon\\Poligon.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAMwLAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:41:35.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Fence.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Fence\\Fence.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Illustrations\\Fence\\Fence.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Illustrations\\Fence\\Fence.cs",
+              "RelativeToolTip": "Fundatia\\Illustrations\\Fence\\Fence.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T22:54:48.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Style.cs",
+              "DocumentMoniker": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Assets\\Style.cs",
+              "RelativeDocumentMoniker": "Fundatia\\Assets\\Style.cs",
+              "ToolTip": "D:\\ORADEA\\SEM1\\Grafica\\Fundatia\\Fundatia\\Assets\\Style.cs",
+              "RelativeToolTip": "Fundatia\\Assets\\Style.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:46:18.854Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
